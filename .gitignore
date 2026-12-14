@@ -1,0 +1,6 @@
+*a.out
+*test*
+*.o
+*.d
+libft.a
+.editorconfig

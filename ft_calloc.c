@@ -6,7 +6,7 @@
 /*   By: ayteyssi <ayteyssi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 13:26:36 by ayteyssi          #+#    #+#             */
-/*   Updated: 2025/11/20 16:49:27 by ayteyssi         ###   ########.fr       */
+/*   Updated: 2026/12/14 18:07:52 by ayteyssi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	if (result == NULL)
 		return (NULL);
 	i = 0;
-	while (i < nmemb * size)
+	while (i / size < nmemb)
 	{
 		result[i] = 0;
 		i++;
